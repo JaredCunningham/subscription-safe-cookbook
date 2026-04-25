@@ -74,7 +74,7 @@ Guide + working persona templates + setup script. Deploy in 90 minutes.
 </tr>
 </table>
 
-<sub>Need it built for you? **[DFY Install — $1,000](https://jaredcunningham.gumroad.com/l/dfy-install)**</sub>
+<sub>Don't want to spend a Saturday on setup? **[Async DFY — $299](https://jaredcunningham.gumroad.com/l/dfy-install)** · _no Zoom, ever_</sub>
 
 ---
 
